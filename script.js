@@ -1,4 +1,3 @@
-
 const updateScrollProgress = () => {
     const totalHeight =
         document.documentElement.scrollHeight -
